@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Power BI temp / autosave
+*.pbix.bak
+~$*.pbix
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp

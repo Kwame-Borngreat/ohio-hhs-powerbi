@@ -1,0 +1,7 @@
+# The data generator (scripts/generate_data.py) uses only the Python standard
+# library — no installation is required to reproduce the dataset.
+#
+#   python scripts/generate_data.py
+#
+# pandas is optional, only if you want to do your own analysis on the CSVs:
+# pandas>=2.0

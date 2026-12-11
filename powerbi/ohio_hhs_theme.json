@@ -1,0 +1,30 @@
+{
+  "name": "Ohio HHS Analytics",
+  "dataColors": [
+    "#28506B", "#C0781C", "#3F7E6E", "#9C3B4E", "#6B6FAE",
+    "#4C8FB5", "#C9A227", "#7C8B94", "#173C52", "#A85A2A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#13212B",
+  "tableAccent": "#28506B",
+  "good": "#3F7E6E",
+  "neutral": "#C0781C",
+  "bad": "#9C3B4E",
+  "maximum": "#173C52",
+  "center": "#7C8B94",
+  "minimum": "#E0E7EA",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 16, "color": "#13212B" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#28506B" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4C5E69" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E0E7EA" } }, "radius": 8 }],
+        "title": [{ "fontColor": { "solid": { "color": "#13212B" } }, "fontSize": 13 }]
+      }
+    }
+  }
+}
